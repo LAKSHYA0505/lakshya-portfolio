@@ -1,5 +1,13 @@
 @import "tailwindcss";
+::selection {
+  background: rgba(163, 230, 53, 0.25);
+  color: #f0f0f0;
+}
 
+::-moz-selection {
+  background: rgba(163, 230, 53, 0.25);
+  color: #f0f0f0;
+}
 :root {
   /* Background */
   --bg-primary:   #0a0a0a;
