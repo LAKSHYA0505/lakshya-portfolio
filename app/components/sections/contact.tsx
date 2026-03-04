@@ -27,7 +27,7 @@ const SOCIALS = [
   },
 ];
 
-const EMAIL = "lakshyagarg0505@gmail.com";
+const EMAIL = "garglakshya00@gmail.com";
 
 function useInView(threshold = 0.1) {
   const ref = useRef<HTMLDivElement>(null);
